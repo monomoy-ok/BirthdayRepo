@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff2f5">
+<title>For Bublu ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#c96683;--deep:#a94f6c;--ink:#543744;--cream:#fff8f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+button{font:inherit}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:30px 20px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 20%,#fff 0,#fff5f6 42%,#fce5eb 100%)}
+.hero-inner{position:relative;z-index:1;max-width:540px}.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.7rem;color:#b66a80}
+h1,.section-title{font-family:'Playfair Display',serif;font-weight:600}.hero h1{font-size:clamp(3.2rem,15vw,6rem);line-height:1;margin:15px 0;color:var(--deep)}
+.hero p{font-size:1rem;line-height:1.7;color:#805c69}.primary{border:0;background:var(--rose);color:white;padding:14px 23px;border-radius:999px;box-shadow:0 8px 22px #c9668338;cursor:pointer;margin-top:18px;text-decoration:none;display:inline-block}
+.primary:active{transform:scale(.97)}.heart{position:absolute;color:#e7a5b7;opacity:.55;animation:float 8s linear infinite;pointer-events:none}
+@keyframes float{from{transform:translateY(110vh) rotate(0)}to{transform:translateY(-15vh) rotate(360deg)}}
+section{padding:76px 20px;text-align:center}.section-title{font-size:clamp(2rem,8vw,3rem);color:var(--deep);margin:8px 0 12px}
+.sub{color:#8b6b76;line-height:1.7;max-width:520px;margin:0 auto 28px}.cake-wrap{margin:32px auto 0;max-width:330px;cursor:pointer}
+.cake{font-size:6.3rem;filter:drop-shadow(0 12px 8px #b77a8930);transition:transform .3s}.cake:hover{transform:translateY(-6px) rotate(-2deg)}
+.hint{font-size:.83rem;color:#a36b7d}.envelope-area{background:#fff0f3}.envelope{width:min(300px,82vw);height:190px;margin:35px auto 12px;position:relative;cursor:pointer;perspective:800px;filter:drop-shadow(0 15px 18px #a95d7220)}
+.env-back{position:absolute;inset:0;background:#e9a9b9;border-radius:9px}.letter{position:absolute;left:8%;width:84%;height:155px;bottom:12px;background:#fffdf9;border-radius:5px;padding:18px 14px;transition:transform .8s;z-index:1;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;color:var(--deep);font-size:1.15rem}
+.env-front{position:absolute;inset:0;background:#f2bdc9;clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:2;border-radius:8px}
+.env-flap{position:absolute;inset:0;background:#dc91a5;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .7s;z-index:3}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}.envelope.open .letter{transform:translateY(-125px);transition-delay:.25s}
+.letter-full{max-width:550px;margin:30px auto 0;padding:0 8px;line-height:1.9;color:#765765;display:none}
+.letter-full.show{display:block;animation:fade .7s}@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:600px;margin:28px auto}
+.photo{aspect-ratio:4/5;border-radius:15px;background:linear-gradient(145deg,#f8dce3,#fff0e9);overflow:hidden;display:grid;place-items:center;color:#b47c8c;font-size:.85rem}
+.photo img{width:100%;height:100%;object-fit:cover}.photo{position:relative}.photo img{display:block}.photo span{padding:12px}.music{background:#fff5f1}
+.footer{padding:45px 20px;text-align:center;color:#a77a88;font-size:.82rem}.tiny{font-size:1.4rem;color:#d77b96}.hidden{display:none}
+.intro-screen{position:fixed;inset:0;z-index:20;display:grid;place-items:center;text-align:center;padding:28px;background:radial-gradient(circle at 50% 20%,#fff 0,#fff5f6 48%,#f5dce4 100%);transition:opacity .55s,visibility .55s}.intro-screen.dismissed{opacity:0;visibility:hidden;pointer-events:none}.intro-card{max-width:420px}.intro-heart{font-size:3.2rem;color:#c96683;display:block;margin-bottom:14px;animation:pulse 1.5s ease-in-out infinite}@keyframes pulse{50%{transform:scale(1.12)}}.intro-screen h2{font:600 clamp(2.3rem,10vw,3.5rem) 'Playfair Display',serif;color:var(--deep);margin:8px 0}.intro-screen p{color:#805c69;line-height:1.7}.sound-note{font-size:.78rem;color:#a36b7d;margin-top:15px}
+@media(min-width:650px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="intro-screen" id="intro-screen"><div class="intro-card"><span class="intro-heart">♡</span><div class="eyebrow">a little surprise for you</div><h2>Hey, Bublu</h2><p>Someone made something with a whole lot of love.<br>Tap once to open it. ❤️</p><button class="primary" id="enter-button" onclick="enterSurprise()">Open your surprise ♡</button><p class="sound-note" id="sound-note">Your song will start when you enter.</p></div></div>
+<header class="hero" id="top"><div class="hero-inner"><div class="eyebrow">a tiny universe made for you</div><h1>Hey, Bublu! <span class="tiny">♡</span></h1><p>I made you a little something.<br>Take a breath, smile, and come open your surprise.</p><button class="primary" onclick="document.querySelector('#cake-time').scrollIntoView({behavior:'smooth'})">Open your surprise ♡</button></div></header>
+<section id="cake-time"><div class="eyebrow">first things first</div><h2 class="section-title">Make a little wish</h2><p class="sub">Tap the cake to blow out the candles. I hope every little wish of yours finds its way to you.</p><div class="cake-wrap" onclick="blowCandles()" role="button" tabindex="0" aria-label="Blow out the birthday candles"><div class="cake" id="cake">🎂</div></div><p class="hint" id="cake-hint">Tap your cake ♡</p></section>
+<section class="envelope-area" id="letter"><div class="eyebrow">something from my heart</div><h2 class="section-title">A letter for you</h2><p class="sub">There's a little note waiting inside. Tap the envelope to open it.</p><div class="envelope" id="envelope" onclick="openLetter()" role="button" tabindex="0" aria-label="Open the birthday letter"><div class="env-back"></div><div class="letter">To my favourite person ♡</div><div class="env-front"></div><div class="env-flap"></div></div><div class="hint">tap to open ♡</div>
+<div class="letter-full" id="letter-full"><p>Happy Birthday, Upasona. ❤️</p><p>Thank you for everything...</p><p>Ei website-ta ei eto kichhur moddhe ami jani na kemon banalam, kintu 10 minute phone theke ja baniyechi, etai.</p><p>Ami hoyto sotti toke ar special feel korate pari na. Tao ei ekta din, ami sotti mon theke toke thank you bolte chai.</p><p>Tui aaj-o janis na re, tui amar kache ki. Ami hoyto sotti khub kharap, kintu Mono toke sotti khub, khub bhalobashe. Khub.</p><p>Jani na ki hobe, bhoy kore. Kintu ami toke chhara bachte parini, parbo-o na.</p><p>— Mono ❤️</p><p><button class="primary" onclick="showSecret()">One more tiny surprise ✨</button></p><p id="secret" class="hidden">P.S. If I could choose all over again, I'd still choose you. Every single time. 💗</p></div></section>
+<section id="memories"><div class="eyebrow">little moments, big love</div><h2 class="section-title">Our memories</h2><p class="sub">A few favourite snapshots of us. We'll fill these with your photos.</p><div class="gallery">
+<div class="photo"><img src="photo1.jpg" alt="Our favourite moment" loading="lazy"></div><div class="photo"><img src="photo2.jpg" alt="That lovely day" loading="lazy"></div><div class="photo"><img src="photo3.jpg" alt="Just us" loading="lazy"></div><div class="photo"><img src="photo4.jpg" alt="One for the memories" loading="lazy"></div>
+</div></section>
+<section class="music"><div class="eyebrow">press play, think of us</div><h2 class="section-title">Our little soundtrack</h2><p class="sub">A song for this moment, playing softly in the background. ♡</p><audio id="our-song" loop preload="auto"><source src="tui-bolle.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><p class="hint" id="music-hint">The song starts when you open your surprise. ♡</p></section>
+<footer class="footer">Made with a whole lot of love, just for Bublu <span class="tiny">♡</span><br><a href="#top" style="color:inherit">back to the top ↑</a></footer>
+<script>
+function enterSurprise(){const audio=document.getElementById('our-song');const note=document.getElementById('sound-note');audio.play().then(()=>{document.getElementById('intro-screen').classList.add('dismissed')}).catch(()=>{note.textContent='The surprise is opening; if sound is unavailable, check that tui-bolle.mp3 was uploaded beside index.html.';document.getElementById('intro-screen').classList.add('dismissed')});}
+function blowCandles(){document.getElementById('cake').textContent='🍰';document.getElementById('cake-hint').textContent='Wish sent to the universe! ✨'}
+function openLetter(){const e=document.getElementById('envelope');e.classList.toggle('open');if(e.classList.contains('open'))setTimeout(()=>document.getElementById('letter-full').classList.add('show'),650);else document.getElementById('letter-full').classList.remove('show')}
+function showSecret(){document.getElementById('secret').classList.toggle('hidden')}
+for(let i=0;i<17;i++){const h=document.createElement('div');h.className='heart';h.textContent=['♡','♥','✧'][i%3];h.style.left=(Math.random()*100)+'%';h.style.fontSize=(12+Math.random()*20)+'px';h.style.animationDelay=(-Math.random()*9)+'s';h.style.animationDuration=(7+Math.random()*8)+'s';document.querySelector('.hero').appendChild(h)}
+</script>
+</body></html>
